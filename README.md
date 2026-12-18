@@ -1,4 +1,4 @@
-# Entry_projects-# Global Olympic Analytics Report
+# Global Olympic Analytics Report
 
 ## Project Overview
 
